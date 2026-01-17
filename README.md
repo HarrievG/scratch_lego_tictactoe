@@ -1,1 +1,1 @@
-# scatch_lego_tictactoe
+# scratch_lego_tictactoe
